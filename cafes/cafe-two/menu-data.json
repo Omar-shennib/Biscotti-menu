@@ -1,0 +1,31 @@
+{
+  "cafeName": "Cafe Two",
+  "subtitle": "Coffee - Brunch - Bakery",
+  "coverImage": "",
+  "themeColor": "#2e5e4e",
+  "currency": "€",
+  "categories": [
+    {
+      "id": "mains",
+      "name": "Mains",
+      "bannerImage": "",
+      "description": "One short line about this section",
+      "items": [
+        {
+          "name": "Example Dish",
+          "description": "One-line description of the dish",
+          "allergens": "Contains gluten",
+          "image": "",
+          "prices": [{ "label": "", "price": "12.00" }]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "bannerImage": "",
+      "description": "",
+      "items": []
+    }
+  ]
+}

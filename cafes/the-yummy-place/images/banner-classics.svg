@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a5230"/><stop offset="1" stop-color="#362614"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe9de"/><stop offset="1" stop-color="#b8ad9b"/></linearGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="140" cy="100" r="210" fill="#fff" opacity=".05"/>
+<circle cx="1100" cy="590" r="250" fill="#000" opacity=".14"/>
+<g transform="translate(880 260)">
+<circle cy="-130" r="22" fill="url(#metal)"/>
+<path d="M-170 90 A 170 150 0 0 1 170 90 Z" fill="url(#metal)"/>
+<path d="M-170 90 A 170 150 0 0 1 170 90" fill="none" stroke="#8f8471" stroke-width="6" opacity=".5"/>
+<rect x="-215" y="86" width="430" height="16" rx="8" fill="#f4ede2"/>
+<path d="M-60 -70 q 20 -60 60 -70 M-84 -20 q 30 -70 84 -84" stroke="#fff" stroke-width="10" fill="none" opacity=".45" stroke-linecap="round"/>
+</g>
+<rect width="1200" height="675" filter="url(#g)" opacity=".5"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d2a1c"/><stop offset="1" stop-color="#3f130c"/></linearGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0"/></filter>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="80" cy="80" r="110" fill="#fff" opacity=".06"/>
+<circle r="0" fill="none"/>
+<circle cx="300" cy="315" r="200" fill="#f4ede2"/>
+<circle cx="300" cy="315" r="148" fill="none" stroke="#d8c6ae" stroke-width="6"/>
+<g transform="rotate(-8 300 300)">
+<rect x="190" y="255" width="220" height="92" rx="22" fill="#e8734a"/>
+<rect x="196" y="278" width="208" height="16" rx="8" fill="#c94f31"/>
+<rect x="210" y="312" width="180" height="10" rx="5" fill="#c94f31" opacity=".8"/>
+<g stroke="#f9b58e" stroke-width="5" opacity=".7"><line x1="225" y1="262" x2="225" y2="340"/><line x1="300" y1="258" x2="300" y2="345"/><line x1="375" y1="262" x2="375" y2="340"/></g>
+</g>
+<ellipse cx="418" cy="240" rx="34" ry="18" fill="#7a9a4e"/>
+<ellipse cx="442" cy="262" rx="24" ry="13" fill="#8fae5e"/>
+<circle cx="172" cy="382" r="8" fill="#7a9a4e"/><circle cx="192" cy="396" r="6" fill="#8fae5e"/>
+<rect width="600" height="600" filter="url(#g)" opacity=".5"/>
+</svg>

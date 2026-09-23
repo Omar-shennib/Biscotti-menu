@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FDF8F3"/>
+    <stop offset="1" stop-color="#F5E8DC"/>
+  </linearGradient>
+  <linearGradient id="swirl" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8B1A1A" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#8B1A1A" stop-opacity=".06"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+
+<!-- decorative swirl top left -->
+<path d="M-20 60 C 80 20, 200 80, 180 200 C 160 320, 60 300, 80 200 C 100 120, 160 140, 140 220" fill="none" stroke="#8B1A1A" stroke-width="3" stroke-opacity=".22" stroke-linecap="round"/>
+<path d="M20 20 C 140 -10, 280 90, 240 240 C 210 360, 80 340, 110 220 C 130 130, 200 150, 170 240" fill="none" stroke="#8B1A1A" stroke-width="2" stroke-opacity=".13" stroke-linecap="round"/>
+
+<!-- decorative swirl top right -->
+<path d="M1220 40 C 1100 10, 980 100, 1020 230 C 1055 345, 1180 320, 1140 210 C 1110 125, 1040 148, 1070 238" fill="none" stroke="#8B1A1A" stroke-width="3" stroke-opacity=".22" stroke-linecap="round"/>
+<path d="M1190 -10 C 1060 20, 950 130, 1000 270 C 1040 380, 1170 352, 1130 235 C 1100 148, 1025 170, 1055 258" fill="none" stroke="#8B1A1A" stroke-width="2" stroke-opacity=".13" stroke-linecap="round"/>
+
+<!-- center brand text area -->
+<text x="600" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="128" font-weight="700" text-anchor="middle" fill="#8B1A1A" opacity=".92" letter-spacing="-2">Biscotti</text>
+<text x="600" y="360" font-family="Georgia, serif" font-size="26" font-weight="400" text-anchor="middle" fill="#8B1A1A" opacity=".5" letter-spacing="12">W A R M  B I T E S</text>
+
+<!-- Arabic tagline -->
+<text x="600" y="430" font-family="'Noto Naskh Arabic', Georgia, serif" font-size="22" text-anchor="middle" fill="#8B1A1A" opacity=".55" direction="rtl">حلويات مخبوزة بكل حب</text>
+
+<!-- bottom repeating brand watermark -->
+<g opacity=".06" font-family="Georgia, serif" font-size="70" fill="#8B1A1A" font-weight="700">
+  <text x="30"  y="730">Biscotti</text>
+  <text x="240" y="730">Biscotti</text>
+  <text x="450" y="730">Biscotti</text>
+  <text x="660" y="730">Biscotti</text>
+  <text x="870" y="730">Biscotti</text>
+  <text x="1080" y="730">Biscotti</text>
+</g>
+<g opacity=".1" font-family="Georgia, serif" font-size="110" fill="#8B1A1A" font-weight="700">
+  <text x="-40"  y="800">Biscotti</text>
+  <text x="220"  y="800">Biscotti</text>
+  <text x="510"  y="800">Biscotti</text>
+  <text x="800"  y="800">Biscotti</text>
+  <text x="1060" y="800">Biscotti</text>
+</g>
+
+<!-- corner flourish diamonds -->
+<g fill="#8B1A1A" opacity=".35">
+  <polygon points="80,510 86,520 80,530 74,520" />
+  <polygon points="1120,510 1126,520 1120,530 1114,520" />
+</g>
+<line x1="80" y1="520" x2="80" y2="640" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".25"/>
+<line x1="1120" y1="520" x2="1120" y2="640" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".25"/>
+<line x1="80" y1="640" x2="200" y2="640" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".25"/>
+<line x1="1000" y1="640" x2="1120" y2="640" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".25"/>
+</svg>

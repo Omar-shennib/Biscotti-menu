@@ -1,0 +1,403 @@
+{
+  "cafeName": "Biscotti",
+  "subtitle": "Warm bites",
+  "tagline": "حلويات مخبوزة بكل حب، لتحمل روح البهجة والدفء إليك أينما كنت",
+  "coverImage": "images/biscotti-cookies.jpg",
+  "coverPosition": "center 55%",
+  "themeColor": "#8B1A1A",
+  "bgColor": "#FBF6F1",
+  "cardColor": "#FFFFFF",
+  "inkColor": "#2C1A14",
+  "currency": "د.ل",
+  "currencyPosition": "after",
+  "rtl": true,
+  "locations": [
+    {
+      "city": "طرابلس",
+      "address": "الجرابة، شارع المعدات الطبية",
+      "phone": "0919576391",
+      "map": "https://maps.app.goo.gl/g7HLEycwxvuj7gFP9"
+    },
+    {
+      "city": "القويعة",
+      "address": "بجانب مارينا ماركيت",
+      "phone": "0910859333",
+      "map": "https://maps.app.goo.gl/DvQL2Xr89k9rpcLh9"
+    }
+  ],
+  "social": {
+    "instagram": "https://www.instagram.com/biscotti_ly",
+    "tiktok": "https://www.tiktok.com/@biscotti_ly",
+    "whatsapp": "+218 91-9576391",
+    "facebook": "https://www.facebook.com/Biscotti.ly"
+  },
+  "categories": [
+    {
+      "id": "cookies",
+      "name": "كوكيز",
+      "bannerImage": "images/cookie-tiramisu.jpg",
+      "bannerPosition": "center 55%",
+      "description": "تُخبز يومياً — طرية من الداخل ومقرمشة من الخارج",
+      "items": [
+        {
+          "name": "كوكيز لوز احمر (بوينو)",
+          "image": "images/cookie-bueno.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "9"
+            }
+          ]
+        },
+        {
+          "name": "كوكيز كلاسيك",
+          "image": "images/cookie-classic.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "8"
+            }
+          ]
+        },
+        {
+          "name": "كوكيز براونيز",
+          "image": "images/cookie-brownie.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "8"
+            }
+          ]
+        },
+        {
+          "name": "كوكيز سينابون",
+          "image": "images/cookie-cinnabon.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "10"
+            }
+          ]
+        },
+        {
+          "name": "كوكيز ريد فيلفيت",
+          "image": "images/cookie-red-velvet.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "8"
+            }
+          ]
+        },
+        {
+          "name": "كوكيز تيراميسو",
+          "image": "images/cookie-tiramisu.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "10"
+            }
+          ]
+        },
+        {
+          "name": "كب كوكيز كرز",
+          "image": "images/cup-cookie-cherry.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "6"
+            }
+          ]
+        },
+        {
+          "name": "كب كوكيز كراميل",
+          "image": "images/cup-cookie-caramel.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "name": "مشروبات مثلجة",
+      "bannerImage": "images/biscotti-iced-cup.jpg",
+      "bannerPosition": "center 45%",
+      "description": "منعشة، باردة، وبنكهات مميزة",
+      "items": [
+        {
+          "name": "ميلك شيك فستق",
+          "image": "images/milkshake-pistachio.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "19"
+            }
+          ]
+        },
+        {
+          "name": "ميلك شيك توت",
+          "image": "images/milkshake-berry.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "19"
+            }
+          ]
+        },
+        {
+          "name": "ميلك شيك براونيز",
+          "image": "images/milkshake-brownie.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "19"
+            }
+          ]
+        },
+        {
+          "name": "ايس لاتيه",
+          "image": "images/iced-latte.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "12"
+            }
+          ]
+        },
+        {
+          "name": "ايس سبانيش لاتيه",
+          "image": "images/iced-spanish-latte.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "فرابتشينو",
+          "image": "images/frappuccino.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "18"
+            }
+          ]
+        },
+        {
+          "name": "فرابتشينو كراميل",
+          "image": "images/frappuccino-caramel.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "20"
+            }
+          ]
+        },
+        {
+          "name": "ايس وايت موكا",
+          "image": "images/iced-white-mocha.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "12"
+            }
+          ]
+        },
+        {
+          "name": "فراولة ليمونيت",
+          "image": "images/strawberry-lemonade.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "باشن فروت ليمونيت",
+          "image": "images/passion-fruit-lemonade.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "توت بيري ليمونيت",
+          "image": "images/berry-lemonade.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "سموذي توت بري",
+          "image": "images/smoothie-berry.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "22"
+            }
+          ]
+        },
+        {
+          "name": "سموذي مانجو",
+          "image": "images/smoothie-mango.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "22"
+            }
+          ]
+        },
+        {
+          "name": "ايس كوفي فانيليا",
+          "image": "images/iced-coffee-vanilla.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "ايس كوفي كراميل",
+          "image": "images/iced-coffee-caramel.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "ايس سبانيش لاتي كراميل",
+          "image": "images/iced-spanish-latte-caramel.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "17"
+            }
+          ]
+        },
+        {
+          "name": "ايس سينمون لاتي",
+          "image": "images/iced-cinnamon-latte.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "ايس امريكانو",
+          "image": "images/iced-americano.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "10"
+            }
+          ]
+        },
+        {
+          "name": "ايس كوفي بندق (لوز أحمر)",
+          "image": "images/iced-coffee-hazelnut.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        },
+        {
+          "name": "باينابل ليمونيت",
+          "image": "images/pineapple-lemonade.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks",
+      "name": "مشروبات ساخنة",
+      "bannerImage": "images/biscotti-hot-cup.jpg",
+      "bannerPosition": "center 40%",
+      "description": "قهوة مختصة تُحضَّر لك طازجة",
+      "items": [
+        {
+          "name": "كابتشينو",
+          "image": "images/biscotti-hot-cup-sm.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "8"
+            }
+          ]
+        },
+        {
+          "name": "كورتادو",
+          "image": "images/biscotti-hot-cup-sm.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "5"
+            }
+          ]
+        },
+        {
+          "name": "فلات وايت",
+          "image": "images/biscotti-hot-cup-sm.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "5"
+            }
+          ]
+        },
+        {
+          "name": "موكة",
+          "image": "images/biscotti-hot-cup-sm.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "12"
+            }
+          ]
+        },
+        {
+          "name": "سبانيش لاتي",
+          "image": "images/biscotti-hot-cup-sm.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "12"
+            }
+          ]
+        },
+        {
+          "name": "سينامون لاتيه",
+          "image": "images/biscotti-hot-cup-sm.jpg",
+          "prices": [
+            {
+              "label": "",
+              "price": "15"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

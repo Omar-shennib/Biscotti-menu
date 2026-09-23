@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3013"/><stop offset="1" stop-color="#211204"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#ffd27a" stop-opacity=".3"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0"/></filter>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+<ellipse cx="300" cy="470" rx="150" ry="18" fill="#000" opacity=".3"/>
+<g>
+<rect x="220" y="160" width="160" height="290" rx="16" fill="#ffffff" opacity=".07"/>
+<rect x="220" y="160" width="160" height="290" rx="16" fill="none" stroke="#f4ede2" stroke-width="8"/>
+<path d="M230 240 L370 240 L370 434 Q370 440 364 440 L236 440 Q230 440 230 434 Z" fill="#c97b2e"/>
+<path d="M230 240 L370 240 L370 292 L230 292 Z" fill="#f4e3c4"/>
+<g fill="#e8ce9a"><circle cx="255" cy="266" r="8"/><circle cx="300" cy="258" r="10"/><circle cx="345" cy="266" r="8"/></g>
+</g>
+<circle cx="345" cy="230" r="14" fill="#8e2f22"/>
+<line x1="352" y1="219" x2="368" y2="196" stroke="#5a3a20" stroke-width="5" stroke-linecap="round"/>
+<rect width="600" height="600" filter="url(#g)" opacity=".5"/>
+</svg>

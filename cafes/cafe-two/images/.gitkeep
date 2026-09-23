@@ -1,0 +1,3 @@
+This folder holds the cafe's photos (cover.jpg, dish shots, category banners).
+Reference them from menu-data.json as "images/<filename>".
+This file only exists so git tracks the empty folder — delete it once you add images.

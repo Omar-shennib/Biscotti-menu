@@ -1,0 +1,152 @@
+{
+  "cafeName": "The Yummy Place",
+  "subtitle": "Restaurant - Bar - Cocktail bar",
+  "coverImage": "images/cover.svg",
+  "themeColor": "#c0392b",
+  "currency": "€",
+  "categories": [
+    {
+      "id": "entrees",
+      "name": "Entrees",
+      "bannerImage": "images/banner-entrees.svg",
+      "description": "Served with pasta or fries",
+      "items": [
+        {
+          "name": "Miso Glazed Salmon",
+          "description": "Sweet salt miso with butter, charred spring onion",
+          "allergens": "Contains gluten, lactose",
+          "image": "images/miso-glazed-salmon.svg",
+          "prices": [{ "label": "", "price": "22.00" }]
+        },
+        {
+          "name": "Roasted Venison",
+          "description": "Venison with red wine vinegar, roasted root vegetables",
+          "allergens": "Contains gluten, sulfite",
+          "image": "images/roasted-venison.svg",
+          "prices": [
+            { "label": "300g", "price": "18.00" },
+            { "label": "400g", "price": "22.00" }
+          ]
+        },
+        {
+          "name": "Black Truffle Risotto",
+          "description": "Carnaroli rice, Périgord black truffle, aged parmesan",
+          "allergens": "Contains lactose",
+          "image": "images/black-truffle-risotto.svg",
+          "prices": [{ "label": "", "price": "19.50" }]
+        },
+        {
+          "name": "Pan-Seared Scallops",
+          "description": "Cauliflower purée, brown butter, crispy capers",
+          "allergens": "Contains molluscs, lactose",
+          "image": "images/pan-seared-scallops.svg",
+          "prices": [{ "label": "", "price": "24.00" }]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "bannerImage": "images/banner-drinks.svg",
+      "description": "Shaken, stirred and poured at the bar",
+      "items": [
+        {
+          "name": "Espresso Martini",
+          "description": "Vodka, fresh-pulled espresso, coffee liqueur",
+          "allergens": "",
+          "image": "images/espresso-martini.svg",
+          "prices": [{ "label": "", "price": "12.00" }]
+        },
+        {
+          "name": "Barrel-Aged Negroni",
+          "description": "Gin, Campari, sweet vermouth — rested 60 days in oak",
+          "allergens": "",
+          "image": "images/barrel-aged-negroni.svg",
+          "prices": [{ "label": "", "price": "13.00" }]
+        },
+        {
+          "name": "Whisky Sour",
+          "description": "Bourbon, lemon, demerara, silky egg-white foam",
+          "allergens": "Contains egg",
+          "image": "images/whisky-sour.svg",
+          "prices": [{ "label": "", "price": "12.50" }]
+        },
+        {
+          "name": "House Red — Tempranillo",
+          "description": "Rioja, Spain · dark cherry, vanilla, soft tannin",
+          "allergens": "Contains sulfites",
+          "image": "images/house-red-tempranillo.svg",
+          "prices": [
+            { "label": "Glass", "price": "6.50" },
+            { "label": "Bottle", "price": "26.00" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "bannerImage": "images/banner-desserts.svg",
+      "description": "Made in-house every morning",
+      "items": [
+        {
+          "name": "Chocolate Lava Cake",
+          "description": "Molten 70% dark chocolate, vanilla bean ice cream",
+          "allergens": "Contains gluten, lactose, egg",
+          "image": "images/chocolate-lava-cake.svg",
+          "prices": [{ "label": "", "price": "9.00" }]
+        },
+        {
+          "name": "Classic Tiramisu",
+          "description": "Espresso-soaked savoiardi, mascarpone, cocoa dust",
+          "allergens": "Contains gluten, lactose, egg",
+          "image": "images/classic-tiramisu.svg",
+          "prices": [{ "label": "", "price": "8.50" }]
+        },
+        {
+          "name": "Flourless Chocolate Cake",
+          "description": "Dense ganache centre, macerated berries, chantilly",
+          "allergens": "Contains lactose, egg",
+          "image": "images/flourless-chocolate-cake.svg",
+          "prices": [{ "label": "", "price": "9.50" }]
+        }
+      ]
+    },
+    {
+      "id": "the-classics",
+      "name": "The Classics",
+      "bannerImage": "images/banner-classics.svg",
+      "description": "The dishes our regulars never let us take off",
+      "items": [
+        {
+          "name": "Rotisserie Chicken",
+          "description": "Half bird, herb butter, dripping-roast potatoes, jus",
+          "allergens": "Contains lactose",
+          "image": "images/rotisserie-chicken.svg",
+          "prices": [{ "label": "", "price": "16.50" }]
+        },
+        {
+          "name": "The Yummy Burger",
+          "description": "Dry-aged beef, smoked cheddar, brioche, skin-on fries",
+          "allergens": "Contains gluten, lactose, egg, sesame",
+          "image": "images/the-yummy-burger.svg",
+          "prices": [
+            { "label": "Single", "price": "14.50" },
+            { "label": "Double", "price": "18.00" }
+          ]
+        },
+        {
+          "name": "Caesar Salad",
+          "description": "Baby gem, anchovy dressing, sourdough croutons, parmesan",
+          "allergens": "Contains gluten, lactose, egg, fish"
+        },
+        {
+          "name": "Soup of the Day",
+          "description": "Ask your server — always fresh, always seasonal",
+          "allergens": "Ask about allergens",
+          "prices": [{ "label": "", "price": "7.50" }]
+        }
+      ]
+    }
+  ]
+}

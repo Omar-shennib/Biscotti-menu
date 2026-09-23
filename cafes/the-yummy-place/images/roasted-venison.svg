@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d2418"/><stop offset="1" stop-color="#34100a"/></linearGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0"/></filter>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="510" cy="90" r="110" fill="#fff" opacity=".06"/>
+<circle cx="300" cy="315" r="200" fill="#f4ede2"/>
+<circle cx="300" cy="315" r="148" fill="none" stroke="#d8c6ae" stroke-width="6"/>
+<path d="M170 380 Q 300 430 430 370 L 430 398 Q 300 458 170 408 Z" fill="#7a1f18" opacity=".9"/>
+<g>
+<circle cx="252" cy="290" r="52" fill="#5a2a20"/><circle cx="252" cy="290" r="52" fill="none" stroke="#38160e" stroke-width="8" opacity=".7"/><circle cx="252" cy="290" r="30" fill="#7c4034"/>
+<circle cx="352" cy="300" r="52" fill="#5a2a20"/><circle cx="352" cy="300" r="52" fill="none" stroke="#38160e" stroke-width="8" opacity=".7"/><circle cx="352" cy="300" r="30" fill="#7c4034"/>
+</g>
+<g fill="#c96b2e"><ellipse cx="206" cy="392" rx="24" ry="12"/><ellipse cx="392" cy="386" rx="20" ry="10"/></g>
+<g fill="#7a9a4e"><circle cx="300" cy="222" r="7"/><circle cx="322" cy="214" r="5"/><circle cx="282" cy="212" r="5"/></g>
+<rect width="600" height="600" filter="url(#g)" opacity=".5"/>
+</svg>

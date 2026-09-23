@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33190f"/><stop offset=".55" stop-color="#1c0f09"/><stop offset="1" stop-color="#0e0704"/></linearGradient>
+<radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffce8a" stop-opacity=".85"/><stop offset=".4" stop-color="#e8963f" stop-opacity=".35"/><stop offset="1" stop-color="#e8963f" stop-opacity="0"/></radialGradient>
+<radialGradient id="candle" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffdca6" stop-opacity=".9"/><stop offset="1" stop-color="#c96b1e" stop-opacity="0"/></radialGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<circle cx="300" cy="150" r="150" fill="url(#lamp)"/>
+<circle cx="620" cy="100" r="190" fill="url(#lamp)"/>
+<circle cx="940" cy="170" r="130" fill="url(#lamp)"/>
+<line x1="620" y1="0" x2="620" y2="78" stroke="#000" stroke-width="3" opacity=".6"/>
+<line x1="300" y1="0" x2="300" y2="128" stroke="#000" stroke-width="3" opacity=".6"/>
+<line x1="940" y1="0" x2="940" y2="148" stroke="#000" stroke-width="3" opacity=".6"/>
+<path d="M0 620 Q 300 560 600 600 T 1200 590 L1200 800 L0 800 Z" fill="#160b06"/>
+<path d="M0 620 Q 300 560 600 600 T 1200 590" fill="none" stroke="#3a2012" stroke-width="5"/>
+<circle cx="430" cy="645" r="46" fill="url(#candle)"/>
+<circle cx="820" cy="628" r="34" fill="url(#candle)"/>
+<g fill="#ffce8a" opacity=".35">
+<circle cx="180" cy="300" r="7"/><circle cx="245" cy="360" r="5"/><circle cx="1050" cy="320" r="8"/><circle cx="985" cy="390" r="4"/><circle cx="760" cy="300" r="5"/><circle cx="530" cy="270" r="6"/>
+</g>
+<rect width="1200" height="800" filter="url(#g)" opacity=".55"/>
+</svg>

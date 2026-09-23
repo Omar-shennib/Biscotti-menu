@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FDF8F3"/>
+    <stop offset="1" stop-color="#EEE0F0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M-10 50 C 90 10, 220 80, 190 210 C 165 325, 55 305, 78 198" fill="none" stroke="#8B1A1A" stroke-width="2.5" stroke-opacity=".2" stroke-linecap="round"/>
+<path d="M1210 30 C 1090 5, 970 105, 1012 238 C 1048 352, 1178 325, 1140 212" fill="none" stroke="#8B1A1A" stroke-width="2.5" stroke-opacity=".2" stroke-linecap="round"/>
+
+<!-- iced latte cup -->
+<g transform="translate(600 310)">
+  <!-- cup -->
+  <path d="M-75 -130 L-88 130 Q0 150 88 130 L75 -130 Z" fill="#FDF8F3" stroke="#8B1A1A" stroke-width="6" stroke-linejoin="round"/>
+  <!-- liquid layers -->
+  <path d="M-73 -30 L-86 130 Q0 150 86 130 L73 -30 Z" fill="#7B4F9E" opacity=".25"/>
+  <path d="M-75 -130 L-73 -30 L73 -30 L75 -130 Z" fill="#F9F0E0" opacity=".6"/>
+  <!-- ice cubes -->
+  <rect x="-40" y="-100" width="30" height="30" rx="5" fill="#fff" opacity=".7" transform="rotate(15 -40 -100)"/>
+  <rect x="14" y="-110" width="28" height="28" rx="5" fill="#fff" opacity=".65" transform="rotate(-10 14 -110)"/>
+  <rect x="-10" y="-70" width="24" height="24" rx="4" fill="#fff" opacity=".5" transform="rotate(8)"/>
+  <!-- straw -->
+  <rect x="30" y="-190" width="10" height="220" rx="5" fill="#8B1A1A" opacity=".7" transform="rotate(6 30 -190)"/>
+  <!-- lid -->
+  <ellipse cx="0" cy="-130" rx="75" ry="18" fill="#E8D5C0" stroke="#8B1A1A" stroke-width="5"/>
+</g>
+
+<text x="600" y="600" font-family="'Noto Naskh Arabic', Georgia, serif" font-size="36" text-anchor="middle" fill="#8B1A1A" opacity=".8" direction="rtl">مشروبات باردة</text>
+<g fill="#8B1A1A" opacity=".4"><polygon points="60,300 67,312 60,324 53,312"/><polygon points="1140,300 1147,312 1140,324 1133,312"/></g>
+<line x1="60" y1="312" x2="60" y2="450" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".2"/>
+<line x1="1140" y1="312" x2="1140" y2="450" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".2"/>
+<g opacity=".06" font-family="Georgia,serif" font-size="55" fill="#8B1A1A" font-weight="700">
+  <text x="10" y="660">Biscotti</text><text x="210" y="660">Biscotti</text><text x="410" y="660">Biscotti</text><text x="610" y="660">Biscotti</text><text x="810" y="660">Biscotti</text><text x="1010" y="660">Biscotti</text>
+</g>
+</svg>

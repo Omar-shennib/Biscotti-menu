@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FDF8F3"/>
+    <stop offset="1" stop-color="#F5E0E0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<path d="M-10 50 C 90 10, 220 80, 190 210 C 165 325, 55 305, 78 198" fill="none" stroke="#8B1A1A" stroke-width="2.5" stroke-opacity=".2" stroke-linecap="round"/>
+<path d="M1210 30 C 1090 5, 970 105, 1012 238 C 1048 352, 1178 325, 1140 212" fill="none" stroke="#8B1A1A" stroke-width="2.5" stroke-opacity=".2" stroke-linecap="round"/>
+
+<!-- cupcake -->
+<g transform="translate(600 340)">
+  <!-- wrapper -->
+  <path d="M-85 0 Q-90 110 0 120 Q90 110 85 0 Z" fill="#E8C9B0" stroke="#C4956A" stroke-width="5"/>
+  <line x1="-75" y1="10" x2="-68" y2="115" stroke="#C4956A" stroke-width="3" stroke-opacity=".5"/>
+  <line x1="-40" y1="4" x2="-36" y2="119" stroke="#C4956A" stroke-width="3" stroke-opacity=".5"/>
+  <line x1="0"   y1="2" x2="0"  y2="120" stroke="#C4956A" stroke-width="3" stroke-opacity=".5"/>
+  <line x1="40"  y1="4" x2="36" y2="119" stroke="#C4956A" stroke-width="3" stroke-opacity=".5"/>
+  <line x1="75"  y1="10" x2="68" y2="115" stroke="#C4956A" stroke-width="3" stroke-opacity=".5"/>
+  <!-- frosting swirl -->
+  <path d="M-85 0 Q-100 -60 -60 -90 Q-20 -120 0 -150 Q20 -120 60 -90 Q100 -60 85 0 Z" fill="#8B1A1A" opacity=".85"/>
+  <path d="M-70 -10 Q-80 -50 -45 -80 Q-10 -110 0 -140 Q10 -110 45 -80 Q80 -50 70 -10" fill="#7A1515" opacity=".6"/>
+  <!-- frosting highlight -->
+  <path d="M-40 -80 Q-10 -100 0 -138" stroke="#fff" stroke-width="6" fill="none" opacity=".2" stroke-linecap="round"/>
+  <!-- cherry on top -->
+  <circle cx="0" cy="-155" r="16" fill="#C8102E"/>
+  <path d="M0 -155 Q10 -175 22 -168" fill="none" stroke="#5A8A2A" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<text x="600" y="600" font-family="'Noto Naskh Arabic', Georgia, serif" font-size="36" text-anchor="middle" fill="#8B1A1A" opacity=".8" direction="rtl">كب كوكيز</text>
+<g fill="#8B1A1A" opacity=".4"><polygon points="60,300 67,312 60,324 53,312"/><polygon points="1140,300 1147,312 1140,324 1133,312"/></g>
+<line x1="60" y1="312" x2="60" y2="450" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".2"/>
+<line x1="1140" y1="312" x2="1140" y2="450" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".2"/>
+<g opacity=".06" font-family="Georgia,serif" font-size="55" fill="#8B1A1A" font-weight="700">
+  <text x="10" y="660">Biscotti</text><text x="210" y="660">Biscotti</text><text x="410" y="660">Biscotti</text><text x="610" y="660">Biscotti</text><text x="810" y="660">Biscotti</text><text x="1010" y="660">Biscotti</text>
+</g>
+</svg>

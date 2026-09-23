@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FDF8F3"/>
+    <stop offset="1" stop-color="#F0E0D0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<!-- swirl -->
+<path d="M-10 50 C 90 10, 220 80, 190 210 C 165 325, 55 305, 78 198" fill="none" stroke="#8B1A1A" stroke-width="2.5" stroke-opacity=".2" stroke-linecap="round"/>
+<path d="M1210 30 C 1090 5, 970 105, 1012 238 C 1048 352, 1178 325, 1140 212" fill="none" stroke="#8B1A1A" stroke-width="2.5" stroke-opacity=".2" stroke-linecap="round"/>
+
+<!-- coffee cup illustration -->
+<g transform="translate(600 310)">
+  <!-- saucer -->
+  <ellipse cx="0" cy="120" rx="130" ry="22" fill="#D4A574" opacity=".35"/>
+  <!-- cup body -->
+  <path d="M-90 -60 L-80 110 Q0 128 80 110 L90 -60 Z" fill="#FDF8F3" stroke="#8B1A1A" stroke-width="7" stroke-linejoin="round"/>
+  <!-- cup top ellipse -->
+  <ellipse cx="0" cy="-60" rx="90" ry="22" fill="none" stroke="#8B1A1A" stroke-width="7"/>
+  <!-- liquid surface -->
+  <ellipse cx="0" cy="-58" rx="82" ry="19" fill="#5C2E0A" opacity=".75"/>
+  <!-- handle -->
+  <path d="M90 -20 Q148 -20 148 40 Q148 95 90 95" fill="none" stroke="#8B1A1A" stroke-width="7" stroke-linecap="round"/>
+  <!-- steam lines -->
+  <path d="M-30 -90 Q-22 -118 -30 -146" fill="none" stroke="#8B1A1A" stroke-width="5" stroke-opacity=".3" stroke-linecap="round"/>
+  <path d="M0 -98 Q8 -130 0 -160" fill="none" stroke="#8B1A1A" stroke-width="5" stroke-opacity=".3" stroke-linecap="round"/>
+  <path d="M30 -90 Q38 -118 30 -146" fill="none" stroke="#8B1A1A" stroke-width="5" stroke-opacity=".3" stroke-linecap="round"/>
+</g>
+
+<!-- category label -->
+<text x="600" y="600" font-family="'Noto Naskh Arabic', Georgia, serif" font-size="36" text-anchor="middle" fill="#8B1A1A" opacity=".8" direction="rtl">مشروبات ساخنة</text>
+
+<!-- corner diamonds + lines -->
+<g fill="#8B1A1A" opacity=".4">
+  <polygon points="60,300 67,312 60,324 53,312"/>
+  <polygon points="1140,300 1147,312 1140,324 1133,312"/>
+</g>
+<line x1="60" y1="312" x2="60" y2="450" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".2"/>
+<line x1="1140" y1="312" x2="1140" y2="450" stroke="#8B1A1A" stroke-width="1.5" stroke-opacity=".2"/>
+
+<!-- watermark -->
+<g opacity=".06" font-family="Georgia,serif" font-size="55" fill="#8B1A1A" font-weight="700">
+  <text x="10" y="660">Biscotti</text><text x="210" y="660">Biscotti</text><text x="410" y="660">Biscotti</text><text x="610" y="660">Biscotti</text><text x="810" y="660">Biscotti</text><text x="1010" y="660">Biscotti</text>
+</g>
+</svg>
