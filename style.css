@@ -559,7 +559,9 @@ body:has(.detail[open]) { overflow: hidden; }
   background: var(--card);
   color: var(--ink);
   overflow-y: auto;
-  box-shadow: 0 -12px 40px rgba(0, 0, 0, .35);
+  /* second shadow = solid card colour below the sheet, so pulling it up
+     shows more white sheet instead of a gap */
+  box-shadow: 0 240px 0 var(--card), 0 -12px 40px rgba(0, 0, 0, .35);
 }
 @property --p { syntax: "<number>"; inherits: true; initial-value: 0; }
 .detail { --sheet-ease: cubic-bezier(.32, .72, 0, 1); user-select: none; -webkit-user-select: none; }
