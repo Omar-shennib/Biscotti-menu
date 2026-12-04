@@ -1,26 +1,47 @@
 {
   "cafeName": "Biscotti",
   "subtitle": "Warm bites",
-  "tagline": "حلويات مخبوزة بكل حب، لتحمل روح البهجة والدفء إليك أينما كنت",
+  "tagline": {
+    "en": "Sweets baked with love, bringing joy and warmth to you wherever you are",
+    "ar": "حلويات مخبوزة بكل حب، لتحمل روح البهجة والدفء إليك أينما كنت"
+  },
   "coverImage": "images/biscotti-cookies.jpg",
   "coverPosition": "center 55%",
   "themeColor": "#8B1A1A",
   "bgColor": "#FBF6F1",
   "cardColor": "#FFFFFF",
   "inkColor": "#2C1A14",
-  "currency": "د.ل",
+  "currency": {
+    "en": "LYD",
+    "ar": "د.ل"
+  },
   "currencyPosition": "after",
-  "rtl": true,
+  "languages": [
+    "en",
+    "ar"
+  ],
   "locations": [
     {
-      "city": "طرابلس",
-      "address": "الجرابة، شارع المعدات الطبية",
+      "city": {
+        "en": "Tripoli",
+        "ar": "طرابلس"
+      },
+      "address": {
+        "en": "Al Jaraba, Medical Equipment St.",
+        "ar": "الجرابة، شارع المعدات الطبية"
+      },
       "phone": "0919576391",
       "map": "https://maps.app.goo.gl/g7HLEycwxvuj7gFP9"
     },
     {
-      "city": "القويعة",
-      "address": "بجانب مارينا ماركيت",
+      "city": {
+        "en": "Al Quwaya",
+        "ar": "القويعة"
+      },
+      "address": {
+        "en": "Next to Marina Market",
+        "ar": "بجانب مارينا ماركيت"
+      },
       "phone": "0910859333",
       "map": "https://maps.app.goo.gl/DvQL2Xr89k9rpcLh9"
     }
@@ -34,13 +55,22 @@
   "categories": [
     {
       "id": "cookies",
-      "name": "كوكيز",
+      "name": {
+        "en": "Cookies",
+        "ar": "كوكيز"
+      },
       "bannerImage": "images/cookie-tiramisu.jpg",
       "bannerPosition": "center 55%",
-      "description": "تُخبز يومياً — طرية من الداخل ومقرمشة من الخارج",
+      "description": {
+        "en": "Baked daily — soft inside, crisp outside",
+        "ar": "تُخبز يومياً — طرية من الداخل ومقرمشة من الخارج"
+      },
       "items": [
         {
-          "name": "كوكيز لوز احمر (بوينو)",
+          "name": {
+            "en": "Hazelnut Cookie (Bueno)",
+            "ar": "كوكيز لوز احمر (بوينو)"
+          },
           "image": "images/cookie-bueno.jpg",
           "prices": [
             {
@@ -50,7 +80,10 @@
           ]
         },
         {
-          "name": "كوكيز كلاسيك",
+          "name": {
+            "en": "Classic Cookie",
+            "ar": "كوكيز كلاسيك"
+          },
           "image": "images/cookie-classic.jpg",
           "prices": [
             {
@@ -60,7 +93,10 @@
           ]
         },
         {
-          "name": "كوكيز براونيز",
+          "name": {
+            "en": "Brownie Cookie",
+            "ar": "كوكيز براونيز"
+          },
           "image": "images/cookie-brownie.jpg",
           "prices": [
             {
@@ -70,7 +106,10 @@
           ]
         },
         {
-          "name": "كوكيز سينابون",
+          "name": {
+            "en": "Cinnabon Cookie",
+            "ar": "كوكيز سينابون"
+          },
           "image": "images/cookie-cinnabon.jpg",
           "prices": [
             {
@@ -80,7 +119,10 @@
           ]
         },
         {
-          "name": "كوكيز ريد فيلفيت",
+          "name": {
+            "en": "Red Velvet Cookie",
+            "ar": "كوكيز ريد فيلفيت"
+          },
           "image": "images/cookie-red-velvet.jpg",
           "prices": [
             {
@@ -90,7 +132,10 @@
           ]
         },
         {
-          "name": "كوكيز تيراميسو",
+          "name": {
+            "en": "Tiramisu Cookie",
+            "ar": "كوكيز تيراميسو"
+          },
           "image": "images/cookie-tiramisu.jpg",
           "prices": [
             {
@@ -100,7 +145,10 @@
           ]
         },
         {
-          "name": "كب كوكيز كرز",
+          "name": {
+            "en": "Cherry Cookie Cup",
+            "ar": "كب كوكيز كرز"
+          },
           "image": "images/cup-cookie-cherry.jpg",
           "prices": [
             {
@@ -110,7 +158,10 @@
           ]
         },
         {
-          "name": "كب كوكيز كراميل",
+          "name": {
+            "en": "Caramel Cookie Cup",
+            "ar": "كب كوكيز كراميل"
+          },
           "image": "images/cup-cookie-caramel.jpg",
           "prices": [
             {
@@ -123,13 +174,22 @@
     },
     {
       "id": "cold-drinks",
-      "name": "مشروبات مثلجة",
+      "name": {
+        "en": "Iced Drinks",
+        "ar": "مشروبات مثلجة"
+      },
       "bannerImage": "images/biscotti-iced-cup.jpg",
       "bannerPosition": "center 45%",
-      "description": "منعشة، باردة، وبنكهات مميزة",
+      "description": {
+        "en": "Refreshing, cold and full of flavor",
+        "ar": "منعشة، باردة، وبنكهات مميزة"
+      },
       "items": [
         {
-          "name": "ميلك شيك فستق",
+          "name": {
+            "en": "Pistachio Milkshake",
+            "ar": "ميلك شيك فستق"
+          },
           "image": "images/milkshake-pistachio.jpg",
           "prices": [
             {
@@ -139,7 +199,10 @@
           ]
         },
         {
-          "name": "ميلك شيك توت",
+          "name": {
+            "en": "Berry Milkshake",
+            "ar": "ميلك شيك توت"
+          },
           "image": "images/milkshake-berry.jpg",
           "prices": [
             {
@@ -149,7 +212,10 @@
           ]
         },
         {
-          "name": "ميلك شيك براونيز",
+          "name": {
+            "en": "Brownie Milkshake",
+            "ar": "ميلك شيك براونيز"
+          },
           "image": "images/milkshake-brownie.jpg",
           "prices": [
             {
@@ -159,7 +225,10 @@
           ]
         },
         {
-          "name": "ايس لاتيه",
+          "name": {
+            "en": "Iced Latte",
+            "ar": "ايس لاتيه"
+          },
           "image": "images/iced-latte.jpg",
           "prices": [
             {
@@ -169,7 +238,10 @@
           ]
         },
         {
-          "name": "ايس سبانيش لاتيه",
+          "name": {
+            "en": "Iced Spanish Latte",
+            "ar": "ايس سبانيش لاتيه"
+          },
           "image": "images/iced-spanish-latte.jpg",
           "prices": [
             {
@@ -179,7 +251,10 @@
           ]
         },
         {
-          "name": "فرابتشينو",
+          "name": {
+            "en": "Frappuccino",
+            "ar": "فرابتشينو"
+          },
           "image": "images/frappuccino.jpg",
           "prices": [
             {
@@ -189,7 +264,10 @@
           ]
         },
         {
-          "name": "فرابتشينو كراميل",
+          "name": {
+            "en": "Caramel Frappuccino",
+            "ar": "فرابتشينو كراميل"
+          },
           "image": "images/frappuccino-caramel.jpg",
           "prices": [
             {
@@ -199,7 +277,10 @@
           ]
         },
         {
-          "name": "ايس وايت موكا",
+          "name": {
+            "en": "Iced White Mocha",
+            "ar": "ايس وايت موكا"
+          },
           "image": "images/iced-white-mocha.jpg",
           "prices": [
             {
@@ -209,7 +290,10 @@
           ]
         },
         {
-          "name": "فراولة ليمونيت",
+          "name": {
+            "en": "Strawberry Lemonade",
+            "ar": "فراولة ليمونيت"
+          },
           "image": "images/strawberry-lemonade.jpg",
           "prices": [
             {
@@ -219,7 +303,10 @@
           ]
         },
         {
-          "name": "باشن فروت ليمونيت",
+          "name": {
+            "en": "Passion Fruit Lemonade",
+            "ar": "باشن فروت ليمونيت"
+          },
           "image": "images/passion-fruit-lemonade.jpg",
           "prices": [
             {
@@ -229,7 +316,10 @@
           ]
         },
         {
-          "name": "توت بيري ليمونيت",
+          "name": {
+            "en": "Berry Lemonade",
+            "ar": "توت بيري ليمونيت"
+          },
           "image": "images/berry-lemonade.jpg",
           "prices": [
             {
@@ -239,7 +329,10 @@
           ]
         },
         {
-          "name": "سموذي توت بري",
+          "name": {
+            "en": "Wild Berry Smoothie",
+            "ar": "سموذي توت بري"
+          },
           "image": "images/smoothie-berry.jpg",
           "prices": [
             {
@@ -249,7 +342,10 @@
           ]
         },
         {
-          "name": "سموذي مانجو",
+          "name": {
+            "en": "Mango Smoothie",
+            "ar": "سموذي مانجو"
+          },
           "image": "images/smoothie-mango.jpg",
           "prices": [
             {
@@ -259,7 +355,10 @@
           ]
         },
         {
-          "name": "ايس كوفي فانيليا",
+          "name": {
+            "en": "Vanilla Iced Coffee",
+            "ar": "ايس كوفي فانيليا"
+          },
           "image": "images/iced-coffee-vanilla.jpg",
           "prices": [
             {
@@ -269,7 +368,10 @@
           ]
         },
         {
-          "name": "ايس كوفي كراميل",
+          "name": {
+            "en": "Caramel Iced Coffee",
+            "ar": "ايس كوفي كراميل"
+          },
           "image": "images/iced-coffee-caramel.jpg",
           "prices": [
             {
@@ -279,7 +381,10 @@
           ]
         },
         {
-          "name": "ايس سبانيش لاتي كراميل",
+          "name": {
+            "en": "Caramel Iced Spanish Latte",
+            "ar": "ايس سبانيش لاتي كراميل"
+          },
           "image": "images/iced-spanish-latte-caramel.jpg",
           "prices": [
             {
@@ -289,7 +394,10 @@
           ]
         },
         {
-          "name": "ايس سينمون لاتي",
+          "name": {
+            "en": "Iced Cinnamon Latte",
+            "ar": "ايس سينمون لاتي"
+          },
           "image": "images/iced-cinnamon-latte.jpg",
           "prices": [
             {
@@ -299,7 +407,10 @@
           ]
         },
         {
-          "name": "ايس امريكانو",
+          "name": {
+            "en": "Iced Americano",
+            "ar": "ايس امريكانو"
+          },
           "image": "images/iced-americano.jpg",
           "prices": [
             {
@@ -309,7 +420,10 @@
           ]
         },
         {
-          "name": "ايس كوفي بندق (لوز أحمر)",
+          "name": {
+            "en": "Hazelnut Iced Coffee",
+            "ar": "ايس كوفي بندق (لوز أحمر)"
+          },
           "image": "images/iced-coffee-hazelnut.jpg",
           "prices": [
             {
@@ -319,7 +433,10 @@
           ]
         },
         {
-          "name": "باينابل ليمونيت",
+          "name": {
+            "en": "Pineapple Lemonade",
+            "ar": "باينابل ليمونيت"
+          },
           "image": "images/pineapple-lemonade.jpg",
           "prices": [
             {
@@ -332,13 +449,22 @@
     },
     {
       "id": "hot-drinks",
-      "name": "مشروبات ساخنة",
+      "name": {
+        "en": "Hot Drinks",
+        "ar": "مشروبات ساخنة"
+      },
       "bannerImage": "images/biscotti-hot-cup.jpg",
       "bannerPosition": "center 40%",
-      "description": "قهوة مختصة تُحضَّر لك طازجة",
+      "description": {
+        "en": "Specialty coffee, freshly made for you",
+        "ar": "قهوة مختصة تُحضَّر لك طازجة"
+      },
       "items": [
         {
-          "name": "كابتشينو",
+          "name": {
+            "en": "Cappuccino",
+            "ar": "كابتشينو"
+          },
           "image": "images/biscotti-hot-cup-sm.jpg",
           "prices": [
             {
@@ -348,7 +474,10 @@
           ]
         },
         {
-          "name": "كورتادو",
+          "name": {
+            "en": "Cortado",
+            "ar": "كورتادو"
+          },
           "image": "images/biscotti-hot-cup-sm.jpg",
           "prices": [
             {
@@ -358,7 +487,10 @@
           ]
         },
         {
-          "name": "فلات وايت",
+          "name": {
+            "en": "Flat White",
+            "ar": "فلات وايت"
+          },
           "image": "images/biscotti-hot-cup-sm.jpg",
           "prices": [
             {
@@ -368,7 +500,10 @@
           ]
         },
         {
-          "name": "موكة",
+          "name": {
+            "en": "Mocha",
+            "ar": "موكة"
+          },
           "image": "images/biscotti-hot-cup-sm.jpg",
           "prices": [
             {
@@ -378,7 +513,10 @@
           ]
         },
         {
-          "name": "سبانيش لاتي",
+          "name": {
+            "en": "Spanish Latte",
+            "ar": "سبانيش لاتي"
+          },
           "image": "images/biscotti-hot-cup-sm.jpg",
           "prices": [
             {
@@ -388,7 +526,10 @@
           ]
         },
         {
-          "name": "سينامون لاتيه",
+          "name": {
+            "en": "Cinnamon Latte",
+            "ar": "سينامون لاتيه"
+          },
           "image": "images/biscotti-hot-cup-sm.jpg",
           "prices": [
             {

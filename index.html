@@ -30,8 +30,8 @@
     <!-- Locations + social injected here by app.js -->
 
     <!-- 3 · Sticky category tabs + search -->
-    <nav id="tabsbar" class="tabsbar" hidden aria-label="أقسام القائمة">
-      <button id="search-btn" class="search-btn" aria-label="بحث في القائمة" aria-expanded="false">
+    <nav id="tabsbar" class="tabsbar" hidden aria-label="Menu sections">
+      <button id="search-btn" class="search-btn" aria-label="Search the menu" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
@@ -40,9 +40,9 @@
       <div id="tabs" class="tabs" role="tablist"></div>
       <div id="searchbox" class="searchbox" hidden>
         <input id="search-input" type="search"
-          placeholder="ابحث عن منتج…"
-          autocomplete="off" aria-label="بحث في القائمة" />
-        <button id="search-close" class="search-close" aria-label="إغلاق البحث">
+          placeholder="Search for an item…"
+          autocomplete="off" aria-label="Search the menu" />
+        <button id="search-close" class="search-close" aria-label="Close search">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" aria-hidden="true">
             <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
@@ -72,10 +72,10 @@
         <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
         <path d="M12 9v4"/><path d="M12 17h.01"/>
       </svg>
-      <h2>القائمة غير متاحة</h2>
+      <h2>Menu unavailable</h2>
       <p id="error-detail"></p>
-      <p class="error-hint">إذا فتحت الملف مباشرةً من القرص، المتصفح يمنع تحميل JSON —
-        استخدم <code>npx serve .</code> ثم افتح <code>?cafe=biscotti</code></p>
+      <p class="error-hint">Opened straight from disk? Browsers block loading JSON from
+        <code>file://</code> — run <code>npx serve .</code> and open <code>?cafe=biscotti</code></p>
     </section>
 
     <footer class="foot" id="foot" hidden>

@@ -6,6 +6,29 @@
 
 const $ = (sel) => document.querySelector(sel);
 
+/* ---------- Language ----------
+   Text fields in menu-data.json may be a plain string or
+   { "en": "...", "ar": "..." }. "languages" lists what a cafe offers;
+   the first entry is the default. Choice: ?lang=xx, else last pick. */
+const UI = {
+  en: {
+    nav: "Menu sections", search: "Search the menu", placeholder: "Search for an item…",
+    close: "Close search", soon: "Coming soon — stay tuned", results: "Search results",
+    noResults: (q) => `No results for "${q}"`, visit: "Visit us",
+    unavailable: "Menu unavailable", switchTo: "العربية", switchLabel: "ع",
+  },
+  ar: {
+    nav: "أقسام القائمة", search: "بحث في القائمة", placeholder: "ابحث عن منتج…",
+    close: "إغلاق البحث", soon: "قريباً — ترقبوا المزيد", results: "نتائج البحث",
+    noResults: (q) => `لا توجد نتائج لـ "${q}"`, visit: "فروعنا",
+    unavailable: "القائمة غير متاحة", switchTo: "English", switchLabel: "EN",
+  },
+};
+let lang = new URLSearchParams(location.search).get("lang")
+  || localStorage.getItem("lang") || "en";
+const ui = () => UI[lang] || UI.en;
+const t = (v) => (v && typeof v === "object") ? (v[lang] ?? v.en ?? Object.values(v)[0]) : v;
+
 function cafeId() {
   const q = new URLSearchParams(location.search).get("cafe");
   if (q) return q;
@@ -56,7 +79,7 @@ function priceHtml(prices, currency, after) {
   const cur = currency ? `<span class="cur">${esc(currency)}</span>` : "";
   return rows.map((p) => `
     <div class="price">
-      ${p.label ? `<span class="plabel">${esc(p.label)}</span>` : ""}
+      ${p.label ? `<span class="plabel">${esc(t(p.label))}</span>` : ""}
       ${after ? "" : cur}<span class="amount">${esc(p.price)}</span>${after ? cur : ""}
     </div>`).join("");
 }
@@ -70,7 +93,7 @@ function itemHtml(item, id, cur, catName) {
   if (hasImage) {
     thumbHtml = `<div class="thumb">
       <img data-thumb loading="lazy" decoding="async"
-        src="${esc(imgSrc(item.image, id))}" alt="${esc(item.name)}">
+        src="${esc(imgSrc(item.image, id))}" alt="${esc(t(item.name))}">
       </div>`;
   }
   // no-thumb class: text-only card when the item has no photo
@@ -81,9 +104,9 @@ function itemHtml(item, id, cur, catName) {
       ${thumbHtml}
       <div class="ibody">
         ${catName ? `<span class="cat-tag">${esc(catName)}</span>` : ""}
-        <h3>${esc(item.name)}</h3>
-        ${item.description ? `<p class="desc">${esc(item.description)}</p>` : ""}
-        ${item.allergens ? `<p class="allerg">${esc(item.allergens)}</p>` : ""}
+        <h3>${esc(t(item.name))}</h3>
+        ${item.description ? `<p class="desc">${esc(t(item.description))}</p>` : ""}
+        ${item.allergens ? `<p class="allerg">${esc(t(item.allergens))}</p>` : ""}
         ${hasPriceValues ? `<div class="prices">${priceHtml(prices, cur.symbol, cur.after)}</div>` : ""}
       </div>
     </li>`;
@@ -106,13 +129,13 @@ function renderCategory(cat, id, cur) {
     <div class="cat-hero${img ? "" : " cat-hero--plain"}" data-plain="cat-hero--plain">
       ${img}
       <div class="cat-hero-text">
-        <h2>${esc(cat.name)}</h2>
-        ${cat.description ? `<p>${esc(cat.description)}</p>` : ""}
+        <h2>${esc(t(cat.name))}</h2>
+        ${cat.description ? `<p>${esc(t(cat.description))}</p>` : ""}
       </div>
     </div>`;
   const body = (cat.items && cat.items.length)
     ? `<ul class="items">${cat.items.map((it) => itemHtml(it, id, cur)).join("")}</ul>`
-    : `<p class="empty">قريباً — ترقبوا المزيد</p>`;
+    : `<p class="empty">${esc(ui().soon)}</p>`;
   showItems(hero + body);
 }
 
@@ -120,13 +143,15 @@ function renderSearch(q, data, id, cur) {
   const needle = q.toLowerCase();
   const hits = data.categories.flatMap((c) =>
     (c.items || [])
-      .filter((it) => [it.name, it.description, it.allergens].join(" ").toLowerCase().includes(needle))
-      .map((it) => ({ it, cat: c.name })));
+      .filter((it) => [it.name, it.description, it.allergens]
+        .flatMap((v) => (v && typeof v === "object") ? Object.values(v) : [v])
+        .join(" ").toLowerCase().includes(needle))
+      .map((it) => ({ it, cat: t(c.name) })));
   const body = hits.length
     ? `<ul class="items">${hits.map(({ it, cat }) => itemHtml(it, id, cur, cat)).join("")}</ul>`
-    : `<p class="empty">لا توجد نتائج لـ "${esc(q)}"</p>`;
+    : `<p class="empty">${esc(ui().noResults(q))}</p>`;
   showItems(
-    `<div class="results-head"><h2>نتائج البحث</h2><span>${hits.length}</span></div>` + body
+    `<div class="results-head"><h2>${esc(ui().results)}</h2><span>${hits.length}</span></div>` + body
   );
 }
 
@@ -134,7 +159,8 @@ function showError(detail) {
   ["#cover", "#identity", "#tabsbar", "#menu", "#foot"].forEach((s) => ($(s).hidden = true));
   $("#error-detail").textContent = detail;
   $("#error").hidden = false;
-  document.title = "Menu unavailable";
+  $("#error h2").textContent = ui().unavailable;
+  document.title = ui().unavailable;
 }
 
 /* ---------- Location + Social HTML ---------- */
@@ -156,7 +182,7 @@ function buildLocations(locations, title) {
   if (!locations || !locations.length) return "";
   return `<h2 class="visit-title">${esc(title)}</h2>
     <ul class="locations">` +
-    locations.map((loc) => `
+    locations.map((l) => ({ ...l, city: t(l.city), address: t(l.address) })).map((loc) => `
       <li class="location">
         <div class="location-body">
           <div class="location-city">${esc(loc.city)}</div>
@@ -223,18 +249,37 @@ function buildSocial(social) {
     return;
   }
 
-  const cur = {
-    symbol: data.currency ?? "€",
-    after: data.currencyPosition === "after",
-  };
-  const isRtl = !!data.rtl;
-
-  /* RTL */
-  if (isRtl) {
-    document.documentElement.setAttribute("dir", "rtl");
-    document.documentElement.setAttribute("lang", "ar");
+  /* Language — fall back to the cafe's default if the pick isn't offered */
+  const langs = data.languages || [data.rtl ? "ar" : "en"];
+  if (!langs.includes(lang)) lang = langs[0];
+  const isRtl = lang === "ar";
+  document.documentElement.setAttribute("lang", lang);
+  document.documentElement.setAttribute("dir", isRtl ? "rtl" : "ltr");
+  $("#tabsbar").setAttribute("aria-label", ui().nav);
+  $("#search-btn").setAttribute("aria-label", ui().search);
+  $("#search-input").setAttribute("aria-label", ui().search);
+  $("#search-input").placeholder = ui().placeholder;
+  $("#search-close").setAttribute("aria-label", ui().close);
+  if (langs.length > 1) {
+    const next = langs[(langs.indexOf(lang) + 1) % langs.length];
+    const b = document.createElement("button");
+    b.className = "lang-btn";
+    b.textContent = ui().switchLabel;
+    b.setAttribute("aria-label", ui().switchTo);
+    b.title = ui().switchTo;
+    b.addEventListener("click", () => {
+      localStorage.setItem("lang", next);
+      const u = new URL(location.href);
+      u.searchParams.delete("lang");
+      location.href = u; // ponytail: full reload re-renders everything; fine for a static menu
+    });
+    $("#search-btn").after(b);
   }
 
+  const cur = {
+    symbol: t(data.currency) ?? "€",
+    after: data.currencyPosition === "after",
+  };
   /* Theme */
   if (data.themeColor) {
     document.documentElement.style.setProperty("--accent", data.themeColor);
@@ -246,7 +291,7 @@ function buildSocial(social) {
   if (data.cardColor) document.documentElement.style.setProperty("--card", data.cardColor);
   if (data.inkColor)  document.documentElement.style.setProperty("--ink",  data.inkColor);
 
-  document.title = `${data.cafeName} — Menu`;
+  document.title = `${t(data.cafeName)} — Menu`;
 
   /* Identity — name + subtitle. Skipped entirely when the cover photo
      already carries the brand (hideIdentity: true in JSON). */
@@ -254,9 +299,9 @@ function buildSocial(social) {
   if (data.hideIdentity) {
     identity.remove();
   } else {
-    $("#cafe-name").textContent = data.cafeName || "Menu";
-    if (data.subtitle) {
-      $("#cafe-subtitle").textContent = data.subtitle;
+    $("#cafe-name").textContent = t(data.cafeName) || "Menu";
+    if (t(data.subtitle)) {
+      $("#cafe-subtitle").textContent = t(data.subtitle);
     } else {
       $("#cafe-subtitle").remove();
     }
@@ -267,7 +312,7 @@ function buildSocial(social) {
   if (data.coverImage) {
     const cover = $("#cover");
     cover.innerHTML = `<img data-vanish src="${esc(imgSrc(data.coverImage, id))}"
-      alt="${esc(data.cafeName)}" fetchpriority="high"
+      alt="${esc(t(data.cafeName))}" fetchpriority="high"
       ${data.coverPosition ? `style="object-position:${esc(data.coverPosition)}"` : ""}>`;
     if (!data.hideIdentity) {
       identity.className = "cover-brand";
@@ -280,18 +325,18 @@ function buildSocial(social) {
   if (data.tagline) {
     const afterEl = data.coverImage ? $("#cover") : ($("#identity") || $("#cover"));
     afterEl.insertAdjacentHTML("afterend",
-      `<div class="extras"><p class="cafe-tagline">${esc(data.tagline)}</p></div>`);
+      `<div class="extras"><p class="cafe-tagline">${esc(t(data.tagline))}</p></div>`);
   }
 
   /* Branches + social — at the bottom, above the footer */
-  const visitHtml = buildLocations(data.locations, isRtl ? "فروعنا" : "Visit us")
+  const visitHtml = buildLocations(data.locations, ui().visit)
     + buildSocial(data.social);
   if (visitHtml) {
     $("#foot").insertAdjacentHTML("beforebegin", `<section class="visit">${visitHtml}</section>`);
   }
 
   /* Footer */
-  $("#foot-text").textContent = data.cafeName || "";
+  $("#foot-text").textContent = t(data.cafeName) || "";
   $("#foot").hidden = false;
 
   /* Tabs */
@@ -311,7 +356,7 @@ function buildSocial(social) {
 
   tabsEl.innerHTML = data.categories
     .map((c, i) =>
-      `<button class="tab" role="tab" aria-selected="${i === 0}" data-i="${i}">${esc(c.name)}</button>`)
+      `<button class="tab" role="tab" aria-selected="${i === 0}" data-i="${i}">${esc(t(c.name))}</button>`)
     .join("");
   tabsEl.querySelectorAll(".tab").forEach((t) =>
     t.addEventListener("click", () => select(Number(t.dataset.i))));

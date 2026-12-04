@@ -51,6 +51,11 @@ is provided to duplicate for each new cafe.
      `coverPosition` / per-category `bannerPosition` (CSS `object-position`,
      e.g. `"center 40%"`) to choose which part of a photo stays in frame;
      `hideIdentity: true` if the cover photo already shows the cafe name.
+   - Optional, multiple languages: set `languages: ["en", "ar"]` (the first
+     one is the default) and write any text field as
+     `{ "en": "Cookies", "ar": "كوكيز" }` instead of a plain string. A
+     language toggle appears in the tabs bar; Arabic switches the page to
+     RTL. `?lang=ar` in the URL opens a specific language.
    - Each entry in `categories`: `id` (URL-safe, used internally), `name`,
      `bannerImage`, `description`, and its `items`.
    - Each item: `name`, `description`, `allergens` (optional — omit or leave
