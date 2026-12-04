@@ -13,13 +13,13 @@ const $ = (sel) => document.querySelector(sel);
 const UI = {
   en: {
     nav: "Menu sections", search: "Search the menu", placeholder: "Search for an item…",
-    close: "Close search", soon: "Coming soon — stay tuned", results: "Search results",
+    close: "Close search", closeDetail: "Close", ingredients: "Ingredients", allergens: "Allergens", soon: "Coming soon — stay tuned", results: "Search results",
     noResults: (q) => `No results for "${q}"`, visit: "Visit us",
     unavailable: "Menu unavailable", switchTo: "العربية",
   },
   ar: {
     nav: "أقسام القائمة", search: "بحث في القائمة", placeholder: "ابحث عن منتج…",
-    close: "إغلاق البحث", soon: "قريباً — ترقبوا المزيد", results: "نتائج البحث",
+    close: "إغلاق البحث", closeDetail: "إغلاق", ingredients: "المكونات", allergens: "مسببات الحساسية", soon: "قريباً — ترقبوا المزيد", results: "نتائج البحث",
     noResults: (q) => `لا توجد نتائج لـ "${q}"`, visit: "فروعنا",
     unavailable: "القائمة غير متاحة", switchTo: "English",
   },
@@ -70,6 +70,9 @@ function hydrateImages(root) {
 
 /* ---------- HTML builders ---------- */
 
+/* items currently on screen, indexed by data-k; reset on every render */
+let shown = [];
+
 /* currency: symbol string; after: true puts it after the amount ("5 د.ل") */
 function priceHtml(prices, currency, after) {
   if (!prices || !prices.length) return "";
@@ -100,7 +103,8 @@ function itemHtml(item, id, cur, catName) {
   const noThumbClass = hasImage ? "" : " no-thumb";
 
   return `
-    <li class="item${noThumbClass}">
+    <li class="item${noThumbClass}" tabindex="0" role="button"
+      data-k="${shown.push({ item, id, cur, catName }) - 1}">
       ${thumbHtml}
       <div class="ibody">
         ${catName ? `<span class="cat-tag">${esc(catName)}</span>` : ""}
@@ -121,6 +125,7 @@ function showItems(html) {
 }
 
 function renderCategory(cat, id, cur) {
+  shown = [];
   const img = cat.bannerImage
     ? `<img data-vanish src="${esc(imgSrc(cat.bannerImage, id))}" alt=""
          ${cat.bannerPosition ? `style="object-position:${esc(cat.bannerPosition)}"` : ""}>`
@@ -140,6 +145,7 @@ function renderCategory(cat, id, cur) {
 }
 
 function renderSearch(q, data, id, cur) {
+  shown = [];
   const needle = q.toLowerCase();
   const hits = data.categories.flatMap((c) =>
     (c.items || [])
@@ -153,6 +159,35 @@ function renderSearch(q, data, id, cur) {
   showItems(
     `<div class="results-head"><h2>${esc(ui().results)}</h2><span>${hits.length}</span></div>` + body
   );
+}
+
+/* ---------- Product detail sheet (native <dialog>) ---------- */
+
+function openDetail(k) {
+  const { item, id, cur, catName } = shown[k];
+  const prices = item.prices || (item.price ? [{ price: item.price }] : []);
+  const section = (title, v) => v
+    ? `<h4>${esc(title)}</h4><p>${esc(t(v))}</p>` : "";
+  const dlg = $("#detail");
+  dlg.innerHTML = `
+    <button class="detail-close" aria-label="${esc(ui().closeDetail)}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    ${item.image ? `<div class="detail-img"><img data-vanish src="${esc(imgSrc(item.image, id))}"
+        alt="${esc(t(item.name))}"></div>` : ""}
+    <div class="detail-body">
+      ${catName ? `<span class="cat-tag">${esc(catName)}</span>` : ""}
+      <h3>${esc(t(item.name))}</h3>
+      <div class="prices">${priceHtml(prices, cur.symbol, cur.after)}</div>
+      ${item.description ? `<p class="detail-desc">${esc(t(item.description))}</p>` : ""}
+      ${section(ui().ingredients, item.ingredients)}
+      ${section(ui().allergens, item.allergens)}
+    </div>`;
+  hydrateImages(dlg);
+  dlg.querySelector(".detail-close").addEventListener("click", () => dlg.close());
+  dlg.showModal();
+  dlg.focus(); // focus the sheet, not the close button (avoids a stray focus ring on tap)
 }
 
 function showError(detail) {
@@ -386,6 +421,19 @@ function buildSocial(social) {
     else renderCategory(data.categories[active], id, cur);
   });
   input.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSearch(false); });
+
+  /* Tap a product for details. Click on the backdrop (the dialog itself,
+     outside its content) closes it; Esc is handled by <dialog>. */
+  const menu = $("#menu"), dlg = $("#detail");
+  menu.addEventListener("click", (e) => {
+    const li = e.target.closest(".item");
+    if (li) openDetail(Number(li.dataset.k));
+  });
+  menu.addEventListener("keydown", (e) => {
+    const li = e.target.closest(".item");
+    if (li && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openDetail(Number(li.dataset.k)); }
+  });
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
 
   /* First paint */
   hydrateImages(document);

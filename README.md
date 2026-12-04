@@ -63,6 +63,8 @@ is provided to duplicate for each new cafe.
      `prices` — an array so you can support multiple sizes, e.g.
      `[{ "label": "300g", "price": "18.00" }, { "label": "400g", "price": "22.00" }]`.
      For a single price, use one entry with `"label": ""`.
+   - Tapping an item opens a detail sheet with a large photo, its prices,
+     `description`, and the optional `ingredients` and `allergens` fields.
 3. Add the cafe's photos into `blue-lagoon/images/` and match the filenames
    used in `menu-data.json` (any web format works: `.jpg`, `.png`, `.webp`,
    `.svg`).

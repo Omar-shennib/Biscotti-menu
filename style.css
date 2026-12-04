@@ -457,6 +457,8 @@ img { display: block; max-width: 100%; }
   transition: transform .6s var(--ease);
 }
 .item:hover .thumb img { transform: scale(1.05); }
+.item { cursor: pointer; }
+.item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .thumb--ph {
   display: grid;
   place-items: center;
@@ -542,6 +544,101 @@ img { display: block; max-width: 100%; }
   font-size: 14.5px;
   padding: 48px 20px 60px;
 }
+
+/* ---------- Product detail sheet ---------- */
+body:has(.detail[open]) { overflow: hidden; }
+.detail {
+  /* bottom sheet: full width up to the shell, pinned to the bottom */
+  width: min(100%, var(--shell-w));
+  max-width: 100%;
+  max-height: 88dvh;
+  margin: auto auto 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--card);
+  color: var(--ink);
+  overflow-y: auto;
+  box-shadow: 0 -12px 40px rgba(0, 0, 0, .35);
+}
+.detail[open] { animation: sheetUp .38s var(--ease); }
+.detail::backdrop {
+  background: rgba(18, 10, 6, .72);
+  -webkit-backdrop-filter: blur(6px) saturate(.8);
+  backdrop-filter: blur(6px) saturate(.8);
+}
+.detail:focus { outline: none; }
+/* grab handle: reads as a sheet, not part of the page */
+.detail::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  translate: -50% 0;
+  width: 42px; height: 5px;
+  border-radius: 999px;
+  background: var(--line);
+  background: color-mix(in srgb, var(--ink) 18%, transparent);
+}
+@keyframes sheetUp { from { transform: translateY(100%); } }
+
+/* photo inset with its own corners so it doesn't run into the page behind */
+.detail-img {
+  margin: 14px 14px 0;
+  aspect-ratio: 1 / 1;
+  max-height: 46dvh;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--accent-soft);
+  box-shadow: var(--shadow-sm);
+}
+.detail-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.detail-close {
+  position: absolute;
+  top: 26px;
+  inset-inline-end: 26px;
+  z-index: 1;
+  width: 40px; height: 40px;
+  display: grid; place-items: center;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .92);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.detail-close svg { width: 18px; height: 18px; }
+.detail-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.detail-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 22px calc(26px + env(safe-area-inset-bottom));
+}
+.detail-body .cat-tag {
+  align-self: flex-start;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+.detail-body h3 { font-size: 23px; font-weight: 700; line-height: 1.3; }
+.detail-body .prices { margin-top: 2px; padding-top: 0; }
+.detail-body .price .amount { font-size: 22px; }
+.detail-desc { margin-top: 8px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.detail-body h4 {
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.detail-body h4 + p { font-size: 14.5px; line-height: 1.6; }
 
 /* ---------- Skeleton ---------- */
 .cat-skel { padding: 18px 16px 0; }
