@@ -15,13 +15,13 @@ const UI = {
     nav: "Menu sections", search: "Search the menu", placeholder: "Search for an item…",
     close: "Close search", soon: "Coming soon — stay tuned", results: "Search results",
     noResults: (q) => `No results for "${q}"`, visit: "Visit us",
-    unavailable: "Menu unavailable", switchTo: "العربية", switchLabel: "ع",
+    unavailable: "Menu unavailable", switchTo: "العربية",
   },
   ar: {
     nav: "أقسام القائمة", search: "بحث في القائمة", placeholder: "ابحث عن منتج…",
     close: "إغلاق البحث", soon: "قريباً — ترقبوا المزيد", results: "نتائج البحث",
     noResults: (q) => `لا توجد نتائج لـ "${q}"`, visit: "فروعنا",
-    unavailable: "القائمة غير متاحة", switchTo: "English", switchLabel: "EN",
+    unavailable: "القائمة غير متاحة", switchTo: "English",
   },
 };
 let lang = new URLSearchParams(location.search).get("lang")
@@ -264,7 +264,10 @@ function buildSocial(social) {
     const next = langs[(langs.indexOf(lang) + 1) % langs.length];
     const b = document.createElement("button");
     b.className = "lang-btn";
-    b.textContent = ui().switchLabel;
+    b.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/>
+      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`;
     b.setAttribute("aria-label", ui().switchTo);
     b.title = ui().switchTo;
     b.addEventListener("click", () => {

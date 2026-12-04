@@ -274,8 +274,7 @@ img { display: block; max-width: 100%; }
   box-shadow: var(--shadow-sm);
   transition: color .2s, border-color .2s, transform .15s;
 }
-.search-btn svg, .search-close svg { width: 18px; height: 18px; }
-.lang-btn { font: 700 14px/1 var(--font-body); }
+.search-btn svg, .search-close svg, .lang-btn svg { width: 18px; height: 18px; }
 .search-btn:hover, .lang-btn:hover { color: var(--accent); border-color: var(--accent); }
 .search-btn:active, .search-close:active, .lang-btn:active { transform: scale(.92); }
 
