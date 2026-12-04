@@ -166,8 +166,12 @@ function renderSearch(q, data, id, cur) {
 function openDetail(k) {
   const { item, id, cur, catName } = shown[k];
   const prices = item.prices || (item.price ? [{ price: item.price }] : []);
-  const section = (title, v) => v
-    ? `<h4>${esc(title)}</h4><p>${esc(t(v))}</p>` : "";
+  const section = (title, v) => {
+    const x = t(v);
+    if (!x || !x.length) return "";
+    const text = Array.isArray(x) ? x.join(lang === "ar" ? "، " : ", ") : x;
+    return `<h4>${esc(title)}</h4><p>${esc(text)}</p>`;
+  };
   const dlg = $("#detail");
   dlg.innerHTML = `
     <button class="detail-close" aria-label="${esc(ui().closeDetail)}">
@@ -181,13 +185,80 @@ function openDetail(k) {
       <h3>${esc(t(item.name))}</h3>
       <div class="prices">${priceHtml(prices, cur.symbol, cur.after)}</div>
       ${item.description ? `<p class="detail-desc">${esc(t(item.description))}</p>` : ""}
+      ${item.details ? `<p class="detail-desc">${esc(t(item.details))}</p>` : ""}
       ${section(ui().ingredients, item.ingredients)}
       ${section(ui().allergens, item.allergens)}
     </div>`;
   hydrateImages(dlg);
-  dlg.querySelector(".detail-close").addEventListener("click", () => dlg.close());
+  dlg.querySelector(".detail-close").addEventListener("click", () => closeSheet());
+  dlg.style.cssText = "";
   dlg.showModal();
+  // a sheet taller than the screen keeps native scrolling for its text;
+  // the photo and handle stay draggable either way
+  dlg.style.touchAction = dlg.scrollHeight > dlg.clientHeight ? "pan-y" : "none";
   dlg.focus(); // focus the sheet, not the close button (avoids a stray focus ring on tap)
+}
+
+/* Slide the sheet away, then close. v = release speed in px/ms. */
+function closeSheet(v = 0) {
+  const dlg = $("#detail");
+  if (!dlg.open || dlg.dataset.closing) return;
+  dlg.dataset.closing = "1";
+  const h = dlg.offsetHeight;
+  const now = new DOMMatrix(getComputedStyle(dlg).transform).m42;
+  // faster flicks finish faster, like iOS
+  const ms = Math.round(Math.min(380, Math.max(180, (h - now) / Math.max(v, 1.4))));
+  dlg.style.transition = `transform ${ms}ms cubic-bezier(.32,.72,0,1), --p ${ms}ms linear`;
+  dlg.style.transform = `translateY(${h}px)`;
+  dlg.style.setProperty("--p", "1");
+  setTimeout(() => { dlg.close(); dlg.style.cssText = ""; delete dlg.dataset.closing; }, ms);
+}
+
+/* Drag down to dismiss. Pull up rubber-bands; let go and it springs back
+   unless pulled far enough or flicked. */
+function sheetGestures(dlg) {
+  let y0 = 0, dy = 0, lastY = 0, lastT = 0, v = 0, active = false, moved = false;
+  const set = (y) => {
+    // past the top, resist like iOS (grows ever slower)
+    const shown = y >= 0 ? y : -14 * Math.log1p(-y / 14);
+    dlg.style.transform = `translateY(${shown}px)`;
+    dlg.style.setProperty("--p", String(Math.max(0, y) / dlg.offsetHeight));
+  };
+  dlg.addEventListener("pointerdown", (e) => {
+    if (e.button || dlg.dataset.closing || e.target.closest(".detail-close")) return;
+    if (dlg.scrollTop > 0 && !e.target.closest(".detail-img")) return; // let it scroll back up first
+    active = true; moved = false;
+    y0 = lastY = e.clientY; lastT = e.timeStamp; dy = 0; v = 0;
+  });
+  dlg.addEventListener("pointermove", (e) => {
+    if (!active) return;
+    dy = e.clientY - y0;
+    if (!moved && Math.abs(dy) < 4) return;
+    if (!moved) { moved = true; dlg.setPointerCapture(e.pointerId); dlg.style.transition = "none"; }
+    const dt = e.timeStamp - lastT;
+    if (dt > 0) v = 0.8 * ((e.clientY - lastY) / dt) + 0.2 * v; // smoothed px/ms
+    lastY = e.clientY; lastT = e.timeStamp;
+    set(dy);
+  });
+  const end = (e) => {
+    if (!active) return;
+    active = false;
+    if (!moved) return;
+    if (e.timeStamp - lastT > 80) v = 0; // finger paused before letting go: no flick
+    if (dy > dlg.offsetHeight * 0.28 || (v > 0.5 && dy > 10)) return closeSheet(v);
+    // spring back with a small overshoot
+    dlg.style.transition = "transform .55s cubic-bezier(.34,1.36,.64,1), --p .3s ease-out";
+    set(0);
+  };
+  dlg.addEventListener("pointerup", end);
+  dlg.addEventListener("pointercancel", end);
+  // a drag must not count as a tap on the backdrop
+  dlg.addEventListener("click", (e) => {
+    if (moved) { moved = false; return; }
+    const r = dlg.getBoundingClientRect();
+    if (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right) closeSheet();
+  });
+  dlg.addEventListener("cancel", (e) => { e.preventDefault(); closeSheet(); }); // Esc
 }
 
 function showError(detail) {
@@ -422,8 +493,7 @@ function buildSocial(social) {
   });
   input.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSearch(false); });
 
-  /* Tap a product for details. Click on the backdrop (the dialog itself,
-     outside its content) closes it; Esc is handled by <dialog>. */
+  /* Tap a product for details */
   const menu = $("#menu"), dlg = $("#detail");
   menu.addEventListener("click", (e) => {
     const li = e.target.closest(".item");
@@ -433,7 +503,7 @@ function buildSocial(social) {
     const li = e.target.closest(".item");
     if (li && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openDetail(Number(li.dataset.k)); }
   });
-  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+  sheetGestures(dlg);
 
   /* First paint */
   hydrateImages(document);

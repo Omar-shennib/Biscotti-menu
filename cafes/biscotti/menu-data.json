@@ -77,7 +77,31 @@
               "label": "",
               "price": "9"
             }
-          ]
+          ],
+          "details": {
+            "en": "Soft hazelnut cookie with a creamy white centre, inspired by Kinder Bueno.",
+            "ar": "كوكيز بالبندق طرية بقلب كريمي أبيض، مستوحاة من كيندر بوينو."
+          },
+          "ingredients": {
+            "en": [
+              "Flour",
+              "Butter",
+              "Brown sugar",
+              "Eggs",
+              "Hazelnut spread",
+              "White chocolate",
+              "Milk cream"
+            ],
+            "ar": [
+              "دقيق",
+              "زبدة",
+              "سكر بني",
+              "بيض",
+              "كريمة البندق",
+              "شوكولاتة بيضاء",
+              "كريمة الحليب"
+            ]
+          }
         },
         {
           "name": {
@@ -90,7 +114,31 @@
               "label": "",
               "price": "8"
             }
-          ]
+          ],
+          "details": {
+            "en": "Our signature cookie: golden edges, a gooey centre and plenty of chocolate chips.",
+            "ar": "الكوكيز المميزة لدينا: أطراف ذهبية وقلب طري مع الكثير من رقائق الشوكولاتة."
+          },
+          "ingredients": {
+            "en": [
+              "Flour",
+              "Butter",
+              "Brown sugar",
+              "Eggs",
+              "Vanilla",
+              "Chocolate chips",
+              "Sea salt"
+            ],
+            "ar": [
+              "دقيق",
+              "زبدة",
+              "سكر بني",
+              "بيض",
+              "فانيليا",
+              "رقائق الشوكولاتة",
+              "ملح البحر"
+            ]
+          }
         },
         {
           "name": {
@@ -103,7 +151,31 @@
               "label": "",
               "price": "8"
             }
-          ]
+          ],
+          "details": {
+            "en": "Rich, fudgy chocolate cookie with a crackled brownie top.",
+            "ar": "كوكيز شوكولاتة غنية وطرية بسطح براونيز متشقق."
+          },
+          "ingredients": {
+            "en": [
+              "Flour",
+              "Butter",
+              "Cocoa",
+              "Dark chocolate",
+              "Sugar",
+              "Eggs",
+              "Chocolate chunks"
+            ],
+            "ar": [
+              "دقيق",
+              "زبدة",
+              "كاكاو",
+              "شوكولاتة داكنة",
+              "سكر",
+              "بيض",
+              "قطع شوكولاتة"
+            ]
+          }
         },
         {
           "name": {
@@ -116,7 +188,29 @@
               "label": "",
               "price": "10"
             }
-          ]
+          ],
+          "details": {
+            "en": "Cinnamon-sugar cookie swirled with cream cheese frosting, just like a cinnamon roll.",
+            "ar": "كوكيز بالقرفة والسكر مع كريمة الجبن، بطعم لفائف القرفة."
+          },
+          "ingredients": {
+            "en": [
+              "Flour",
+              "Butter",
+              "Brown sugar",
+              "Eggs",
+              "Cinnamon",
+              "Cream cheese frosting"
+            ],
+            "ar": [
+              "دقيق",
+              "زبدة",
+              "سكر بني",
+              "بيض",
+              "قرفة",
+              "كريمة الجبن"
+            ]
+          }
         },
         {
           "name": {
@@ -129,7 +223,31 @@
               "label": "",
               "price": "8"
             }
-          ]
+          ],
+          "details": {
+            "en": "Soft red velvet cookie with a hint of cocoa and white chocolate chips.",
+            "ar": "كوكيز ريد فيلفيت طرية بلمسة كاكاو ورقائق الشوكولاتة البيضاء."
+          },
+          "ingredients": {
+            "en": [
+              "Flour",
+              "Butter",
+              "Sugar",
+              "Eggs",
+              "Cocoa",
+              "White chocolate",
+              "Cream cheese"
+            ],
+            "ar": [
+              "دقيق",
+              "زبدة",
+              "سكر",
+              "بيض",
+              "كاكاو",
+              "شوكولاتة بيضاء",
+              "جبن كريمي"
+            ]
+          }
         },
         {
           "name": {
@@ -142,7 +260,31 @@
               "label": "",
               "price": "10"
             }
-          ]
+          ],
+          "details": {
+            "en": "Coffee-kissed cookie topped with mascarpone cream and a dusting of cocoa.",
+            "ar": "كوكيز بنكهة القهوة مغطاة بكريمة الماسكاربوني ورشة كاكاو."
+          },
+          "ingredients": {
+            "en": [
+              "Flour",
+              "Butter",
+              "Sugar",
+              "Eggs",
+              "Espresso",
+              "Mascarpone cream",
+              "Cocoa powder"
+            ],
+            "ar": [
+              "دقيق",
+              "زبدة",
+              "سكر",
+              "بيض",
+              "إسبريسو",
+              "كريمة الماسكاربوني",
+              "بودرة الكاكاو"
+            ]
+          }
         },
         {
           "name": {
@@ -155,7 +297,25 @@
               "label": "",
               "price": "6"
             }
-          ]
+          ],
+          "details": {
+            "en": "A crisp cookie cup filled with smooth cream and topped with cherries.",
+            "ar": "كوب كوكيز مقرمش محشو بكريمة ناعمة ومزيّن بالكرز."
+          },
+          "ingredients": {
+            "en": [
+              "Cookie dough",
+              "Cream",
+              "Cherry sauce",
+              "Cherries"
+            ],
+            "ar": [
+              "عجينة الكوكيز",
+              "كريمة",
+              "صوص الكرز",
+              "كرز"
+            ]
+          }
         },
         {
           "name": {
@@ -168,7 +328,23 @@
               "label": "",
               "price": "6"
             }
-          ]
+          ],
+          "details": {
+            "en": "A crisp cookie cup filled with cream and drizzled with caramel.",
+            "ar": "كوب كوكيز مقرمش محشو بالكريمة ومغطى بالكراميل."
+          },
+          "ingredients": {
+            "en": [
+              "Cookie dough",
+              "Cream",
+              "Caramel sauce"
+            ],
+            "ar": [
+              "عجينة الكوكيز",
+              "كريمة",
+              "صوص الكراميل"
+            ]
+          }
         }
       ]
     },
@@ -196,7 +372,25 @@
               "label": "",
               "price": "19"
             }
-          ]
+          ],
+          "details": {
+            "en": "Thick, creamy shake blended with pistachio cream.",
+            "ar": "ميلك شيك كثيف وكريمي مخفوق مع كريمة الفستق."
+          },
+          "ingredients": {
+            "en": [
+              "Vanilla ice cream",
+              "Milk",
+              "Pistachio cream",
+              "Whipped cream"
+            ],
+            "ar": [
+              "آيس كريم فانيليا",
+              "حليب",
+              "كريمة الفستق",
+              "كريمة مخفوقة"
+            ]
+          }
         },
         {
           "name": {
@@ -209,7 +403,27 @@
               "label": "",
               "price": "19"
             }
-          ]
+          ],
+          "details": {
+            "en": "Creamy shake blended with mixed berries.",
+            "ar": "ميلك شيك كريمي مخفوق مع التوت المشكل."
+          },
+          "ingredients": {
+            "en": [
+              "Vanilla ice cream",
+              "Milk",
+              "Mixed berries",
+              "Berry syrup",
+              "Whipped cream"
+            ],
+            "ar": [
+              "آيس كريم فانيليا",
+              "حليب",
+              "توت مشكل",
+              "شراب التوت",
+              "كريمة مخفوقة"
+            ]
+          }
         },
         {
           "name": {
@@ -222,7 +436,27 @@
               "label": "",
               "price": "19"
             }
-          ]
+          ],
+          "details": {
+            "en": "Chocolate shake blended with chunks of brownie.",
+            "ar": "ميلك شيك بالشوكولاتة مخفوق مع قطع البراونيز."
+          },
+          "ingredients": {
+            "en": [
+              "Ice cream",
+              "Milk",
+              "Brownie",
+              "Chocolate sauce",
+              "Whipped cream"
+            ],
+            "ar": [
+              "آيس كريم",
+              "حليب",
+              "براونيز",
+              "صوص الشوكولاتة",
+              "كريمة مخفوقة"
+            ]
+          }
         },
         {
           "name": {
@@ -235,7 +469,23 @@
               "label": "",
               "price": "12"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso poured over ice and cold milk.",
+            "ar": "إسبريسو يُسكب على الثلج والحليب البارد."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -248,7 +498,25 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso with milk and sweet condensed milk, served over ice.",
+            "ar": "إسبريسو مع الحليب والحليب المكثف المحلى، يُقدَّم على الثلج."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Condensed milk",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "حليب مكثف",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -261,7 +529,27 @@
               "label": "",
               "price": "18"
             }
-          ]
+          ],
+          "details": {
+            "en": "Iced coffee blended until smooth and topped with whipped cream.",
+            "ar": "قهوة مثلجة مخفوقة حتى النعومة ومغطاة بالكريمة المخفوقة."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Ice",
+              "Sugar syrup",
+              "Whipped cream"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "ثلج",
+              "شراب السكر",
+              "كريمة مخفوقة"
+            ]
+          }
         },
         {
           "name": {
@@ -274,7 +562,27 @@
               "label": "",
               "price": "20"
             }
-          ]
+          ],
+          "details": {
+            "en": "Blended iced coffee with caramel, finished with whipped cream and a caramel drizzle.",
+            "ar": "قهوة مثلجة مخفوقة بالكراميل مع الكريمة المخفوقة وصوص الكراميل."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Ice",
+              "Caramel sauce",
+              "Whipped cream"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "ثلج",
+              "صوص الكراميل",
+              "كريمة مخفوقة"
+            ]
+          }
         },
         {
           "name": {
@@ -287,7 +595,25 @@
               "label": "",
               "price": "12"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso and white chocolate with cold milk over ice.",
+            "ar": "إسبريسو وشوكولاتة بيضاء مع الحليب البارد على الثلج."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "White chocolate sauce",
+              "Milk",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "صوص الشوكولاتة البيضاء",
+              "حليب",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -300,7 +626,27 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Fresh lemonade with sweet strawberries.",
+            "ar": "ليموناضة منعشة مع الفراولة الحلوة."
+          },
+          "ingredients": {
+            "en": [
+              "Lemon juice",
+              "Strawberries",
+              "Sugar syrup",
+              "Water",
+              "Ice"
+            ],
+            "ar": [
+              "عصير ليمون",
+              "فراولة",
+              "شراب السكر",
+              "ماء",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -313,7 +659,27 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Tangy lemonade with tropical passion fruit.",
+            "ar": "ليموناضة منعشة مع فاكهة الباشن فروت الاستوائية."
+          },
+          "ingredients": {
+            "en": [
+              "Lemon juice",
+              "Passion fruit",
+              "Sugar syrup",
+              "Water",
+              "Ice"
+            ],
+            "ar": [
+              "عصير ليمون",
+              "باشن فروت",
+              "شراب السكر",
+              "ماء",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -326,7 +692,27 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Fresh lemonade with mixed berries.",
+            "ar": "ليموناضة منعشة مع التوت المشكل."
+          },
+          "ingredients": {
+            "en": [
+              "Lemon juice",
+              "Mixed berries",
+              "Sugar syrup",
+              "Water",
+              "Ice"
+            ],
+            "ar": [
+              "عصير ليمون",
+              "توت مشكل",
+              "شراب السكر",
+              "ماء",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -339,7 +725,25 @@
               "label": "",
               "price": "22"
             }
-          ]
+          ],
+          "details": {
+            "en": "Thick smoothie of mixed berries and yogurt.",
+            "ar": "سموذي كثيف من التوت المشكل والزبادي."
+          },
+          "ingredients": {
+            "en": [
+              "Mixed berries",
+              "Yogurt",
+              "Honey",
+              "Ice"
+            ],
+            "ar": [
+              "توت مشكل",
+              "زبادي",
+              "عسل",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -352,7 +756,25 @@
               "label": "",
               "price": "22"
             }
-          ]
+          ],
+          "details": {
+            "en": "Smooth, sunny mango blended with yogurt.",
+            "ar": "مانجو ناعمة مخفوقة مع الزبادي."
+          },
+          "ingredients": {
+            "en": [
+              "Mango",
+              "Yogurt",
+              "Honey",
+              "Ice"
+            ],
+            "ar": [
+              "مانجو",
+              "زبادي",
+              "عسل",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -365,7 +787,25 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Iced coffee with milk and a touch of vanilla.",
+            "ar": "قهوة مثلجة بالحليب ولمسة من الفانيليا."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Vanilla syrup",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "شراب الفانيليا",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -378,7 +818,25 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Iced coffee with milk and caramel.",
+            "ar": "قهوة مثلجة بالحليب والكراميل."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Caramel syrup",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "شراب الكراميل",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -391,7 +849,27 @@
               "label": "",
               "price": "17"
             }
-          ]
+          ],
+          "details": {
+            "en": "Our iced Spanish latte with a layer of caramel.",
+            "ar": "آيس سبانيش لاتيه مع طبقة من الكراميل."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Condensed milk",
+              "Caramel",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "حليب مكثف",
+              "كراميل",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -404,7 +882,25 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Iced latte warmed up with cinnamon.",
+            "ar": "لاتيه مثلج بنكهة القرفة الدافئة."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Cinnamon syrup",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "شراب القرفة",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -417,7 +913,23 @@
               "label": "",
               "price": "10"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso and cold water over ice, bold and refreshing.",
+            "ar": "إسبريسو وماء بارد على الثلج، قوي ومنعش."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Water",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "ماء",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -430,7 +942,25 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Iced coffee with milk and nutty hazelnut.",
+            "ar": "قهوة مثلجة بالحليب ونكهة البندق."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Milk",
+              "Hazelnut syrup",
+              "Ice"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب",
+              "شراب البندق",
+              "ثلج"
+            ]
+          }
         },
         {
           "name": {
@@ -443,7 +973,27 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "Fresh lemonade with juicy pineapple.",
+            "ar": "ليموناضة منعشة مع الأناناس."
+          },
+          "ingredients": {
+            "en": [
+              "Lemon juice",
+              "Pineapple",
+              "Sugar syrup",
+              "Water",
+              "Ice"
+            ],
+            "ar": [
+              "عصير ليمون",
+              "أناناس",
+              "شراب السكر",
+              "ماء",
+              "ثلج"
+            ]
+          }
         }
       ]
     },
@@ -471,7 +1021,23 @@
               "label": "",
               "price": "8"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso with steamed milk and a thick layer of foam.",
+            "ar": "إسبريسو مع حليب مبخر وطبقة كثيفة من الرغوة."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Steamed milk",
+              "Milk foam"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب مبخر",
+              "رغوة الحليب"
+            ]
+          }
         },
         {
           "name": {
@@ -484,7 +1050,21 @@
               "label": "",
               "price": "5"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso cut with an equal amount of warm milk.",
+            "ar": "إسبريسو مع كمية مساوية من الحليب الدافئ."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Warm milk"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب دافئ"
+            ]
+          }
         },
         {
           "name": {
@@ -497,7 +1077,21 @@
               "label": "",
               "price": "5"
             }
-          ]
+          ],
+          "details": {
+            "en": "Double espresso with silky, thin microfoam.",
+            "ar": "إسبريسو مزدوج مع رغوة حليب ناعمة وخفيفة."
+          },
+          "ingredients": {
+            "en": [
+              "Double espresso",
+              "Steamed milk"
+            ],
+            "ar": [
+              "إسبريسو مزدوج",
+              "حليب مبخر"
+            ]
+          }
         },
         {
           "name": {
@@ -510,7 +1104,23 @@
               "label": "",
               "price": "12"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso, chocolate and steamed milk.",
+            "ar": "إسبريسو وشوكولاتة وحليب مبخر."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Chocolate sauce",
+              "Steamed milk"
+            ],
+            "ar": [
+              "إسبريسو",
+              "صوص الشوكولاتة",
+              "حليب مبخر"
+            ]
+          }
         },
         {
           "name": {
@@ -523,7 +1133,23 @@
               "label": "",
               "price": "12"
             }
-          ]
+          ],
+          "details": {
+            "en": "Espresso with steamed milk and sweet condensed milk.",
+            "ar": "إسبريسو مع حليب مبخر وحليب مكثف محلى."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Steamed milk",
+              "Condensed milk"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب مبخر",
+              "حليب مكثف"
+            ]
+          }
         },
         {
           "name": {
@@ -536,7 +1162,23 @@
               "label": "",
               "price": "15"
             }
-          ]
+          ],
+          "details": {
+            "en": "A warm latte with cinnamon.",
+            "ar": "لاتيه دافئ بنكهة القرفة."
+          },
+          "ingredients": {
+            "en": [
+              "Espresso",
+              "Steamed milk",
+              "Cinnamon"
+            ],
+            "ar": [
+              "إسبريسو",
+              "حليب مبخر",
+              "قرفة"
+            ]
+          }
         }
       ]
     }

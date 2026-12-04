@@ -561,11 +561,14 @@ body:has(.detail[open]) { overflow: hidden; }
   overflow-y: auto;
   box-shadow: 0 -12px 40px rgba(0, 0, 0, .35);
 }
-.detail[open] { animation: sheetUp .38s var(--ease); }
+@property --p { syntax: "<number>"; inherits: true; initial-value: 0; }
+.detail { --sheet-ease: cubic-bezier(.32, .72, 0, 1); user-select: none; -webkit-user-select: none; }
+.detail[open] { animation: sheetUp .5s var(--sheet-ease); }
 .detail::backdrop {
   background: rgba(18, 10, 6, .72);
   -webkit-backdrop-filter: blur(6px) saturate(.8);
   backdrop-filter: blur(6px) saturate(.8);
+  opacity: calc(1 - var(--p, 0));
 }
 .detail:focus { outline: none; }
 /* grab handle: reads as a sheet, not part of the page */
@@ -585,8 +588,7 @@ body:has(.detail[open]) { overflow: hidden; }
 /* photo inset with its own corners so it doesn't run into the page behind */
 .detail-img {
   margin: 14px 14px 0;
-  aspect-ratio: 1 / 1;
-  max-height: 46dvh;
+  height: min(calc(100vw - 28px), calc(var(--shell-w) - 28px), 46dvh);
   border-radius: var(--radius-sm);
   overflow: hidden;
   background: var(--accent-soft);
@@ -639,6 +641,8 @@ body:has(.detail[open]) { overflow: hidden; }
   color: var(--accent);
 }
 .detail-body h4 + p { font-size: 14.5px; line-height: 1.6; }
+
+@media (prefers-reduced-motion: reduce) { .detail[open] { animation: none; } }
 
 /* ---------- Skeleton ---------- */
 .cat-skel { padding: 18px 16px 0; }
